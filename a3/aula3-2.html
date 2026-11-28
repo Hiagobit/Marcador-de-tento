@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AULA3-2</title>
+    <link rel="stylesheet" href="aula3.css">
+    <!-- <script src="aula3.js"></script> -->
+
+</head>
+<body>
+    <div class="background">
+        <button class="fundo"></button>
+    </div>
+    <header>
+        <h1>Marcador</h1>
+    </header>
+
+    <main>
+        <form action="Truco">
+            <div class="linha">
+                <p>Jogador1</p>
+                <p>Jogador2</p>
+            </div>
+
+            <div class="linha">
+                <button class="more" id="more1"> + </button>            
+                <button class="more" id="more2"> + </button>
+            </div>
+
+            <div class="linha">
+                <input type="text" disabled class="text">
+                <input type="text" disabled class="text">
+            </div> 
+
+            <div class="linha">
+                <button class="less" id="less1"> - </button>
+                <button class="less" id="less2"> - </button>
+            </div>
+
+            
+
+            <div class="linha">
+                <button class="nume" id="seis1"> 6 </button>
+                <button class="nume" id="nove1"> 9 </button>
+                <button class="nume" id="doze1"> 12 </button>
+                <button class="nume" id="seis2"> 6 </button>
+                <button class="nume" id="nove2"> 9 </button>
+                <button class="nume" id="doze2"> 12 </button>
+            </div>
+
+            <div class="linha">
+                <button class="Truco" id="truco1"> Truco </button>
+                <button class="Truco" id="truco2"> Truco </button>
+            </div>   
+        </form>   
+    </main>
+    <script>
+
+        let pontuacao = [0, 0];
+        let valor = { value:1 };
+        let limitepontos = 12;
+        let zerarpontos = 0
+
+        
+
+    //  Funções para adicionar pontos       
+        document.getElementById('more1').addEventListener('click', function(e){
+        e.preventDefault();
+        pontuacao[0] += parseInt(valor.value);
+        if ( pontuacao[0] >= limitepontos) {
+                alert("JOGADOR1 GANHOU")
+                pontuacao[0] = zerarpontos
+            }
+        let inputs = document.querySelectorAll(".text");
+        inputs[0].value = pontuacao[0];
+    })
+        document.getElementById('more2').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[1] += parseInt(valor.value);
+            if ( pontuacao[1] == limitepontos) {
+                alert("JOGADOR2 GANHOU")
+                pontuacao[1] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text")
+            inputs[1].value = pontuacao[1]
+    })
+    // Funções de diminuir pontos
+        document.getElementById('less1').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[0] -= parseInt(valor.value);
+            let inputs = document.querySelectorAll(".text");
+            inputs[0].value = pontuacao[0]
+        })
+        document.getElementById('less2').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[1] -= parseInt(valor.value);
+            let inputs = document.querySelectorAll(".text")
+            inputs[1].value = pontuacao[1]
+
+        }) 
+        // adicionar mais seis pontos
+        document.getElementById('seis1').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[0] += 6;
+            if ( pontuacao[0] >= limitepontos) {
+                alert("JOGADOR1 GANHOU")
+                pontuacao[0] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text")
+            inputs[0].value = pontuacao[0];
+
+        })
+        document.getElementById('seis2').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[1] += 6;
+            if ( pontuacao[1] >= limitepontos) {
+                alert("JOGADOR2 GANHOU")
+                pontuacao[1] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[1].value = pontuacao[1];
+        })
+        // Adicionar nove pontos
+        document.getElementById('nove1').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[0] += 9;
+            if ( pontuacao[0] >= limitepontos) {
+                alert("JOGADOR1 GANHOU")
+                pontuacao[0] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[0].value = pontuacao[0]
+        })
+        document.getElementById('nove2').addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[1] += 9;
+            if ( pontuacao[1] >= limitepontos) {
+                alert("JOGADOR2 GANHOU")
+                pontuacao[1] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[1].value = pontuacao[1];
+        })
+        // Adicionar doze pontos 
+        document.getElementById("doze1").addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[0] += 12;
+            if ( pontuacao[0] >= limitepontos) {
+                alert("JOGADOR1 GANHOU")
+                pontuacao[0] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[0].value = pontuacao[0];
+        })
+        document.getElementById("doze2").addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[1] += 12;
+            if ( pontuacao[1] >= limitepontos) {
+                alert("JOGADOR1 GANHOU")
+                pontuacao[1] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[1].value = pontuacao[1];
+        })
+        document.getElementById("truco1").addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[0] += 3;
+            if ( pontuacao[0] >= limitepontos) {
+                alert("JOGADOR1 GANHOU")
+                pontuacao[0] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[0].value = pontuacao[0];
+        })
+        document.getElementById("truco2").addEventListener('click', function(e){
+            e.preventDefault();
+            pontuacao[1] += 3;
+            if ( pontuacao[1] >= limitepontos) {
+                alert("JOGADOR2 GANHOU")
+                pontuacao[1] = zerarpontos;
+            }
+            let inputs = document.querySelectorAll(".text");
+            inputs[1].value = pontuacao[1];
+        })
+        
+        
+    </script> 
+    
+</body>
+</html>

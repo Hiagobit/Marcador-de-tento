@@ -1,0 +1,129 @@
+* {
+    margin: 5px;
+    padding: 5px;
+    font-family:Verdana ;
+    
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+header {
+    background-color: rgba(150, 150, 150, 0.466);
+    color: black;
+    text-align: center;
+    width: 29.50%;  
+    margin: 0 auto;
+    border: 2px solid black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    
+}
+.fundo {
+    background: rgb(54, 54, 54);
+}
+
+.linha{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    text-align: center;
+    width: 30%;
+    margin: 0 auto;
+    
+}
+.Pontos {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10%;
+    text-align: center;
+    width: 30%;
+    margin: 0 auto;
+    border: 2px solid black;
+    
+}
+.text{
+    justify-content: space-evenly;
+    padding-left: 65px;
+    padding-right: 65px;
+    padding-top: 98px;
+    padding-bottom: 98px;
+    width: 30%;
+    margin: 0 auto;
+    border: 2px solid black;
+    
+}
+.more{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(45, 241, 94, 0.699);
+    padding-left: 24.50%;
+    padding-right: 24.50%;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    text-align: center;
+    width: 30%;
+    margin: 0 auto;
+    border: 2px solid black;
+    
+}
+.less{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(238, 53, 53, 0.699);
+    padding-left: 24.50%;
+    padding-right: 24.50%;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    text-align: center;
+    width: 30%;
+    margin: 0 auto;
+    border: 2px solid black;
+    
+}
+.Truco{
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    background-color: blueviolet;  
+    padding-top: 18px;
+    padding-bottom: 18px; 
+    text-align: center;
+    width: 50%;
+    margin: 0 auto;
+    border: 2px solid black;
+}
+.nume {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    width: 35%;
+    margin: 0 auto;
+    border: 2px solid black;
+    
+}
+.more:hover{
+    background-color: rgba(0, 180, 45, 0.973);
+    color: white;
+}
+.less:hover{
+    background-color: rgb(163, 7, 7);
+    color: white;
+}
+.Truco:hover{
+    background-color: rgb(97, 0, 189);
+    color: white;
+}
+.nume:hover{
+    background-color: rgb(153, 0, 255);
+    color: white;
+}
+
+
+
